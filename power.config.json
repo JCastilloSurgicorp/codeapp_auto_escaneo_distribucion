@@ -1,0 +1,55 @@
+{
+  "appId": "4f2b3fec-eb28-47cd-9ece-1b48a5184a43",
+  "appDisplayName": "Distribución Auto Escaneo",
+  "description": null,
+  "environmentId": "839302dd-fab3-ec48-bc3d-9bbd6ae09fee",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "logoPath": "Default",
+  "localAppUrl": "http://localhost:3000/",
+  "connectionReferences": {},
+  "databaseReferences": {
+    "default.cds": {
+      "databaseDetails": null,
+      "dataSources": {
+        "pa_facturacion": {
+          "entitySetName": "josh_pa_facturacions",
+          "logicalName": "josh_pa_facturacion",
+          "isHidden": false
+        },
+        "pa_pedidos": {
+          "entitySetName": "josh_pa_pedidoses",
+          "logicalName": "josh_pa_pedidos",
+          "isHidden": false
+        },
+        "pa_ordenescompra": {
+          "entitySetName": "cr3bb_ordenescompras",
+          "logicalName": "cr3bb_ordenescompra",
+          "isHidden": false
+        },
+        "pa_gr_busqueda_canjes": {
+          "entitySetName": "josh_pa_gr_busqueda_canjeses",
+          "logicalName": "josh_pa_gr_busqueda_canjes",
+          "isHidden": false
+        },
+        "pa_movil": {
+          "entitySetName": "cr3bb_pa_movils",
+          "logicalName": "cr3bb_pa_movil",
+          "isHidden": false
+        },
+        "pa_personaldistribucion": {
+          "entitySetName": "cr3bb_pa_personaldistribucions",
+          "logicalName": "cr3bb_pa_personaldistribucion",
+          "isHidden": false
+        },
+        "pa_estatusoc": {
+          "entitySetName": "cr3bb_estatusocs",
+          "logicalName": "cr3bb_estatusoc",
+          "isHidden": false
+        }
+      },
+      "actions": null
+    }
+  },
+  "version": "1.0"
+}

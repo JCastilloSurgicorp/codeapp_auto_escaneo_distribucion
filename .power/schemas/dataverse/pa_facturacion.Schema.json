@@ -1,0 +1,719 @@
+{
+  "name": "josh_pa_facturacion",
+  "title": "PA_Facturacion",
+  "schema": {
+    "type": "array",
+    "items": {
+      "type": "object",
+      "x-ms-dataverse-entity": true,
+      "x-ms-dataverse-entityset": "josh_pa_facturacions",
+      "x-ms-dataverse-primary-id": "josh_pa_facturacionid",
+      "x-ms-dataverse-primary-name": "josh_numerofactura",
+      "properties": {
+        "cr3bb_cobrado": {
+          "type": "string",
+          "title": "COBRADO",
+          "x-ms-dataverse-attribute": "cr3bb_cobrado",
+          "x-ms-dataverse-type": "DecimalType"
+        },
+        "cr3bb_condicion_pago": {
+          "type": "string",
+          "title": "CONDICION_PAGO",
+          "x-ms-dataverse-attribute": "cr3bb_condicion_pago",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 60
+        },
+        "cr3bb_destino": {
+          "type": "string",
+          "title": "Lima/Provincia",
+          "x-ms-dataverse-attribute": "cr3bb_destino",
+          "x-ms-dataverse-type": "PicklistType",
+          "enum": [
+            "Lima",
+            "Provincia"
+          ],
+          "x-ms-enum-values": [
+            430980000,
+            430980001
+          ],
+          "Color": [
+            null,
+            null
+          ],
+          "x-ms-optionsetmetadataid": "9edbb808-09b9-f011-bbd3-6045bd3c271f",
+          "x-ms-isGlobal": true,
+          "x-ms-optionsetdisplayname": "PA_LimaProvincia",
+          "x-ms-optionSetType": "Picklist"
+        },
+        "cr3bb_destinoname": {
+          "type": "string",
+          "title": "cr3bb_destinoname",
+          "x-ms-dataverse-attribute": "cr3bb_destinoname",
+          "x-ms-dataverse-type": "VirtualType"
+        },
+        "cr3bb_dias_programados": {
+          "type": "string",
+          "title": "DIAS_PROGRAMADOS",
+          "x-ms-dataverse-attribute": "cr3bb_dias_programados",
+          "x-ms-dataverse-type": "IntegerType"
+        },
+        "cr3bb_direccion_entrega": {
+          "type": "string",
+          "title": "DIRECCION_ENTREGA",
+          "x-ms-dataverse-attribute": "cr3bb_direccion_entrega",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 255
+        },
+        "cr3bb_fecharecep": {
+          "type": "string",
+          "title": "FechaRecep",
+          "x-ms-dataverse-attribute": "cr3bb_fecharecep",
+          "x-ms-dataverse-type": "DateTimeType"
+        },
+        "cr3bb_moneda": {
+          "type": "string",
+          "title": "MONEDA",
+          "x-ms-dataverse-attribute": "cr3bb_moneda",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 60
+        },
+        "cr3bb_movil": {
+          "type": "string",
+          "title": "Movil",
+          "x-ms-dataverse-attribute": "cr3bb_movil",
+          "x-ms-dataverse-type": "LookupType"
+        },
+        "cr3bb_movilname": {
+          "type": "string",
+          "title": "cr3bb_movilname",
+          "x-ms-dataverse-attribute": "cr3bb_movilname",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 850
+        },
+        "cr3bb_nc_anulacion": {
+          "type": "string",
+          "title": "NC_ANULACION",
+          "x-ms-dataverse-attribute": "cr3bb_nc_anulacion",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 35
+        },
+        "cr3bb_nota_credito_factura_canje": {
+          "type": "string",
+          "title": "NOTA_CREDITO_FACTURA_CANJE",
+          "x-ms-dataverse-attribute": "cr3bb_nota_credito_factura_canje",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 20
+        },
+        "cr3bb_personalauxmigracion": {
+          "type": "string",
+          "title": "PersonalAuxMigracion",
+          "x-ms-dataverse-attribute": "cr3bb_personalauxmigracion",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 100
+        },
+        "cr3bb_personalprogramado": {
+          "type": "string",
+          "title": "PersonalProgramado",
+          "x-ms-dataverse-attribute": "cr3bb_personalprogramado",
+          "x-ms-dataverse-type": "LookupType"
+        },
+        "cr3bb_personalprogramadoname": {
+          "type": "string",
+          "title": "cr3bb_personalprogramadoname",
+          "x-ms-dataverse-attribute": "cr3bb_personalprogramadoname",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 850
+        },
+        "cr3bb_recepcionado": {
+          "type": "string",
+          "title": "Recepcionado",
+          "x-ms-dataverse-attribute": "cr3bb_recepcionado",
+          "x-ms-dataverse-type": "BooleanType",
+          "enum": [
+            "No",
+            "Sí"
+          ],
+          "x-ms-enum-values": [
+            0,
+            1
+          ],
+          "Color": [
+            null,
+            null
+          ],
+          "x-ms-optionsetmetadataid": "6f76515b-2f65-f111-ab0c-70a8a5a94148",
+          "x-ms-isGlobal": false,
+          "x-ms-optionsetdisplayname": "Recepcionado",
+          "x-ms-optionSetType": "Boolean"
+        },
+        "cr3bb_recepcionadoname": {
+          "type": "string",
+          "title": "cr3bb_recepcionadoname",
+          "x-ms-dataverse-attribute": "cr3bb_recepcionadoname",
+          "x-ms-dataverse-type": "VirtualType"
+        },
+        "cr3bb_saldo": {
+          "type": "string",
+          "title": "SALDO",
+          "x-ms-dataverse-attribute": "cr3bb_saldo",
+          "x-ms-dataverse-type": "DecimalType"
+        },
+        "cr3bb_tipo_cliente": {
+          "type": "string",
+          "title": "TIPO_CLIENTE",
+          "x-ms-dataverse-attribute": "cr3bb_tipo_cliente",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 60
+        },
+        "cr3bb_usuario_registro": {
+          "type": "string",
+          "title": "USUARIO_REGISTRO",
+          "x-ms-dataverse-attribute": "cr3bb_usuario_registro",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 50
+        },
+        "createdby": {
+          "type": "string",
+          "title": "Autor",
+          "x-ms-dataverse-attribute": "createdby",
+          "x-ms-dataverse-type": "LookupType"
+        },
+        "createdbyname": {
+          "type": "string",
+          "title": "createdbyname",
+          "x-ms-dataverse-attribute": "createdbyname",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 100
+        },
+        "createdbyyominame": {
+          "type": "string",
+          "title": "createdbyyominame",
+          "x-ms-dataverse-attribute": "createdbyyominame",
+          "x-ms-dataverse-type": "StringType",
+          "required": true,
+          "maxLength": 100
+        },
+        "createdon": {
+          "type": "string",
+          "title": "Fecha de creación",
+          "x-ms-dataverse-attribute": "createdon",
+          "x-ms-dataverse-type": "DateTimeType"
+        },
+        "createdonbehalfby": {
+          "type": "string",
+          "title": "Autor (delegado)",
+          "x-ms-dataverse-attribute": "createdonbehalfby",
+          "x-ms-dataverse-type": "LookupType"
+        },
+        "createdonbehalfbyname": {
+          "type": "string",
+          "title": "createdonbehalfbyname",
+          "x-ms-dataverse-attribute": "createdonbehalfbyname",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 100
+        },
+        "createdonbehalfbyyominame": {
+          "type": "string",
+          "title": "createdonbehalfbyyominame",
+          "x-ms-dataverse-attribute": "createdonbehalfbyyominame",
+          "x-ms-dataverse-type": "StringType",
+          "required": true,
+          "maxLength": 100
+        },
+        "exchangerate": {
+          "type": "string",
+          "title": "Tipo de cambio",
+          "x-ms-dataverse-attribute": "exchangerate",
+          "x-ms-dataverse-type": "DecimalType"
+        },
+        "importsequencenumber": {
+          "type": "string",
+          "title": "Número de secuencia de importación",
+          "x-ms-dataverse-attribute": "importsequencenumber",
+          "x-ms-dataverse-type": "IntegerType"
+        },
+        "josh_canceladopagado": {
+          "type": "string",
+          "title": "Cancelado/Pagado",
+          "x-ms-dataverse-attribute": "josh_canceladopagado",
+          "x-ms-dataverse-type": "BooleanType",
+          "enum": [
+            "No",
+            "Sí"
+          ],
+          "x-ms-enum-values": [
+            0,
+            1
+          ],
+          "Color": [
+            null,
+            null
+          ],
+          "x-ms-optionsetmetadataid": "916c03a0-564e-f111-bec6-6045bd396db4",
+          "x-ms-isGlobal": false,
+          "x-ms-optionsetdisplayname": "Cancelado/Pagado",
+          "x-ms-optionSetType": "Boolean"
+        },
+        "josh_canceladopagadoname": {
+          "type": "string",
+          "title": "josh_canceladopagadoname",
+          "x-ms-dataverse-attribute": "josh_canceladopagadoname",
+          "x-ms-dataverse-type": "VirtualType"
+        },
+        "josh_cliente": {
+          "type": "string",
+          "title": "Cliente",
+          "x-ms-dataverse-attribute": "josh_cliente",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 100
+        },
+        "josh_comentario": {
+          "type": "string",
+          "title": "Comentario",
+          "x-ms-dataverse-attribute": "josh_comentario",
+          "x-ms-dataverse-type": "MemoType",
+          "maxLength": 2000
+        },
+        "josh_destino": {
+          "type": "string",
+          "title": "Destino",
+          "x-ms-dataverse-attribute": "josh_destino",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 30
+        },
+        "josh_empresaid": {
+          "type": "string",
+          "title": "EmpresaID",
+          "x-ms-dataverse-attribute": "josh_empresaid",
+          "x-ms-dataverse-type": "IntegerType"
+        },
+        "josh_estadocobranza": {
+          "type": "string",
+          "title": "EstadoCobranza",
+          "x-ms-dataverse-attribute": "josh_estadocobranza",
+          "x-ms-dataverse-type": "PicklistType",
+          "enum": [
+            "Entregado",
+            "No Entregado"
+          ],
+          "x-ms-enum-values": [
+            430980000,
+            430980001
+          ],
+          "Color": [
+            null,
+            null
+          ],
+          "x-ms-optionsetmetadataid": "10f57fca-45e8-f011-8406-7ced8da8d46c",
+          "x-ms-isGlobal": false,
+          "x-ms-optionsetdisplayname": "EstadoCobranza",
+          "x-ms-optionSetType": "Picklist"
+        },
+        "josh_estadocobranzaname": {
+          "type": "string",
+          "title": "josh_estadocobranzaname",
+          "x-ms-dataverse-attribute": "josh_estadocobranzaname",
+          "x-ms-dataverse-type": "VirtualType"
+        },
+        "josh_estadofactura": {
+          "type": "string",
+          "title": "EstadoFactura",
+          "x-ms-dataverse-attribute": "josh_estadofactura",
+          "x-ms-dataverse-type": "PicklistType",
+          "enum": [
+            "Emitido",
+            "Programado",
+            "Rechazado",
+            "Factura por Canje",
+            "Retiro Gratuito",
+            "Venta Entre Empresas",
+            "Anulado por NC",
+            "Nota de Crédito",
+            "Virtual",
+            "Anulado",
+            "Ingresado",
+            "Observado"
+          ],
+          "x-ms-enum-values": [
+            430980000,
+            430980001,
+            430980002,
+            430980003,
+            430980004,
+            430980005,
+            430980006,
+            430980007,
+            430980008,
+            430980009,
+            430980010,
+            430980011
+          ],
+          "Color": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "x-ms-optionsetmetadataid": "0df57fca-45e8-f011-8406-7ced8da8d46c",
+          "x-ms-isGlobal": false,
+          "x-ms-optionsetdisplayname": "EstadoFactura",
+          "x-ms-optionSetType": "Picklist"
+        },
+        "josh_estadofacturaerp": {
+          "type": "string",
+          "title": "EstadoFacturaErp",
+          "x-ms-dataverse-attribute": "josh_estadofacturaerp",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 20
+        },
+        "josh_estadofacturaname": {
+          "type": "string",
+          "title": "josh_estadofacturaname",
+          "x-ms-dataverse-attribute": "josh_estadofacturaname",
+          "x-ms-dataverse-type": "VirtualType"
+        },
+        "josh_fechacobranza": {
+          "type": "string",
+          "title": "FechaCobranza",
+          "x-ms-dataverse-attribute": "josh_fechacobranza",
+          "x-ms-dataverse-type": "DateTimeType"
+        },
+        "josh_fechaemision": {
+          "type": "string",
+          "title": "FechaEmision",
+          "x-ms-dataverse-attribute": "josh_fechaemision",
+          "x-ms-dataverse-type": "DateTimeType"
+        },
+        "josh_fechafacturacion": {
+          "type": "string",
+          "title": "FechaFacturacion",
+          "x-ms-dataverse-attribute": "josh_fechafacturacion",
+          "x-ms-dataverse-type": "DateTimeType"
+        },
+        "josh_fechaprogramado": {
+          "type": "string",
+          "title": "FechaProgramado",
+          "x-ms-dataverse-attribute": "josh_fechaprogramado",
+          "x-ms-dataverse-type": "DateTimeType"
+        },
+        "josh_id_app": {
+          "type": "string",
+          "title": "ID_APP",
+          "x-ms-dataverse-attribute": "josh_id_app",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 100
+        },
+        "josh_materiales": {
+          "type": "string",
+          "title": "Materiales",
+          "x-ms-dataverse-attribute": "josh_materiales",
+          "x-ms-dataverse-type": "PicklistType",
+          "enum": [
+            "Con Material",
+            "Solo Comprobante"
+          ],
+          "x-ms-enum-values": [
+            430980000,
+            430980001
+          ],
+          "Color": [
+            null,
+            null
+          ],
+          "x-ms-optionsetmetadataid": "13f57fca-45e8-f011-8406-7ced8da8d46c",
+          "x-ms-isGlobal": false,
+          "x-ms-optionsetdisplayname": "Materiales",
+          "x-ms-optionSetType": "Picklist"
+        },
+        "josh_materialesname": {
+          "type": "string",
+          "title": "josh_materialesname",
+          "x-ms-dataverse-attribute": "josh_materialesname",
+          "x-ms-dataverse-type": "VirtualType"
+        },
+        "josh_montosoles": {
+          "type": "string",
+          "title": "MontoSoles",
+          "x-ms-dataverse-attribute": "josh_montosoles",
+          "x-ms-dataverse-type": "DecimalType"
+        },
+        "josh_numerofactura": {
+          "type": "string",
+          "title": "NroFactura",
+          "x-ms-dataverse-attribute": "josh_numerofactura",
+          "x-ms-dataverse-type": "StringType",
+          "x-ms-dataverse-primary-name": true,
+          "maxLength": 12
+        },
+        "josh_ordencompra": {
+          "type": "string",
+          "title": "OrdenCompra",
+          "x-ms-dataverse-attribute": "josh_ordencompra",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 50
+        },
+        "josh_pa_facturacionid": {
+          "type": "string",
+          "title": "PA_Facturacion",
+          "x-ms-dataverse-attribute": "josh_pa_facturacionid",
+          "x-ms-dataverse-type": "UniqueidentifierType",
+          "x-ms-dataverse-primary-id": true,
+          "required": true,
+          "x-ms-keyType": "primary"
+        },
+        "josh_pedidoid": {
+          "type": "string",
+          "title": "PedidoID",
+          "x-ms-dataverse-attribute": "josh_pedidoid",
+          "x-ms-dataverse-type": "LookupType"
+        },
+        "josh_pedidoidname": {
+          "type": "string",
+          "title": "josh_pedidoidname",
+          "x-ms-dataverse-attribute": "josh_pedidoidname",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 850
+        },
+        "josh_personalasignado": {
+          "type": "string",
+          "title": "PersonalAsignado",
+          "x-ms-dataverse-attribute": "josh_personalasignado",
+          "x-ms-dataverse-type": "LookupType"
+        },
+        "josh_personalasignadoname": {
+          "type": "string",
+          "title": "josh_personalasignadoname",
+          "x-ms-dataverse-attribute": "josh_personalasignadoname",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 850
+        },
+        "josh_representante": {
+          "type": "string",
+          "title": "Representante",
+          "x-ms-dataverse-attribute": "josh_representante",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 80
+        },
+        "modifiedby": {
+          "type": "string",
+          "title": "Modificado por",
+          "x-ms-dataverse-attribute": "modifiedby",
+          "x-ms-dataverse-type": "LookupType"
+        },
+        "modifiedbyname": {
+          "type": "string",
+          "title": "modifiedbyname",
+          "x-ms-dataverse-attribute": "modifiedbyname",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 100
+        },
+        "modifiedbyyominame": {
+          "type": "string",
+          "title": "modifiedbyyominame",
+          "x-ms-dataverse-attribute": "modifiedbyyominame",
+          "x-ms-dataverse-type": "StringType",
+          "required": true,
+          "maxLength": 100
+        },
+        "modifiedon": {
+          "type": "string",
+          "title": "Fecha de modificación",
+          "x-ms-dataverse-attribute": "modifiedon",
+          "x-ms-dataverse-type": "DateTimeType"
+        },
+        "modifiedonbehalfby": {
+          "type": "string",
+          "title": "Modificado por (delegado)",
+          "x-ms-dataverse-attribute": "modifiedonbehalfby",
+          "x-ms-dataverse-type": "LookupType"
+        },
+        "modifiedonbehalfbyname": {
+          "type": "string",
+          "title": "modifiedonbehalfbyname",
+          "x-ms-dataverse-attribute": "modifiedonbehalfbyname",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 100
+        },
+        "modifiedonbehalfbyyominame": {
+          "type": "string",
+          "title": "modifiedonbehalfbyyominame",
+          "x-ms-dataverse-attribute": "modifiedonbehalfbyyominame",
+          "x-ms-dataverse-type": "StringType",
+          "required": true,
+          "maxLength": 100
+        },
+        "overriddencreatedon": {
+          "type": "string",
+          "title": "Fecha de creación del registro",
+          "x-ms-dataverse-attribute": "overriddencreatedon",
+          "x-ms-dataverse-type": "DateTimeType"
+        },
+        "ownerid": {
+          "type": "string",
+          "title": "Propietario",
+          "x-ms-dataverse-attribute": "ownerid",
+          "x-ms-dataverse-type": "OwnerType",
+          "required": true
+        },
+        "owneridname": {
+          "type": "string",
+          "title": "owneridname",
+          "x-ms-dataverse-attribute": "owneridname",
+          "x-ms-dataverse-type": "StringType",
+          "required": true,
+          "maxLength": 100
+        },
+        "owneridtype": {
+          "type": "string",
+          "title": "owneridtype",
+          "x-ms-dataverse-attribute": "owneridtype",
+          "x-ms-dataverse-type": "EntityNameType",
+          "required": true
+        },
+        "owneridyominame": {
+          "type": "string",
+          "title": "owneridyominame",
+          "x-ms-dataverse-attribute": "owneridyominame",
+          "x-ms-dataverse-type": "StringType",
+          "required": true,
+          "maxLength": 100
+        },
+        "owningbusinessunit": {
+          "type": "string",
+          "title": "Unidad de negocio propietaria",
+          "x-ms-dataverse-attribute": "owningbusinessunit",
+          "x-ms-dataverse-type": "LookupType"
+        },
+        "owningbusinessunitname": {
+          "type": "string",
+          "title": "owningbusinessunitname",
+          "x-ms-dataverse-attribute": "owningbusinessunitname",
+          "x-ms-dataverse-type": "StringType",
+          "required": true,
+          "maxLength": 100
+        },
+        "owningteam": {
+          "type": "string",
+          "title": "Equipo propietario",
+          "x-ms-dataverse-attribute": "owningteam",
+          "x-ms-dataverse-type": "LookupType"
+        },
+        "owninguser": {
+          "type": "string",
+          "title": "Usuario propietario",
+          "x-ms-dataverse-attribute": "owninguser",
+          "x-ms-dataverse-type": "LookupType"
+        },
+        "statecode": {
+          "type": "string",
+          "title": "Estado",
+          "x-ms-dataverse-attribute": "statecode",
+          "x-ms-dataverse-type": "StateType",
+          "required": true,
+          "enum": [
+            "Activo",
+            "Inactivo"
+          ],
+          "x-ms-enum-values": [
+            0,
+            1
+          ],
+          "Color": [
+            null,
+            null
+          ],
+          "x-ms-optionsetmetadataid": "9543203a-fca2-f011-bbd3-000d3a886cfe",
+          "x-ms-isGlobal": false,
+          "x-ms-optionsetdisplayname": "Estado",
+          "x-ms-optionSetType": "State"
+        },
+        "statecodename": {
+          "type": "string",
+          "title": "statecodename",
+          "x-ms-dataverse-attribute": "statecodename",
+          "x-ms-dataverse-type": "VirtualType"
+        },
+        "statuscode": {
+          "type": "string",
+          "title": "Razón para el estado",
+          "x-ms-dataverse-attribute": "statuscode",
+          "x-ms-dataverse-type": "StatusType",
+          "enum": [
+            "Activo",
+            "Inactivo"
+          ],
+          "x-ms-enum-values": [
+            1,
+            2
+          ],
+          "Color": [
+            null,
+            null
+          ],
+          "x-ms-optionsetmetadataid": "9f43203a-fca2-f011-bbd3-000d3a886cfe",
+          "x-ms-isGlobal": false,
+          "x-ms-optionsetdisplayname": "Razón para el estado",
+          "x-ms-optionSetType": "Status"
+        },
+        "statuscodename": {
+          "type": "string",
+          "title": "statuscodename",
+          "x-ms-dataverse-attribute": "statuscodename",
+          "x-ms-dataverse-type": "VirtualType"
+        },
+        "timezoneruleversionnumber": {
+          "type": "string",
+          "title": "Número de versión de regla de zona horaria",
+          "x-ms-dataverse-attribute": "timezoneruleversionnumber",
+          "x-ms-dataverse-type": "IntegerType"
+        },
+        "transactioncurrencyid": {
+          "type": "string",
+          "title": "Divisa",
+          "x-ms-dataverse-attribute": "transactioncurrencyid",
+          "x-ms-dataverse-type": "LookupType"
+        },
+        "transactioncurrencyidname": {
+          "type": "string",
+          "title": "transactioncurrencyidname",
+          "x-ms-dataverse-attribute": "transactioncurrencyidname",
+          "x-ms-dataverse-type": "StringType",
+          "maxLength": 100
+        },
+        "utcconversiontimezonecode": {
+          "type": "string",
+          "title": "Código de zona horaria de conversión UTC",
+          "x-ms-dataverse-attribute": "utcconversiontimezonecode",
+          "x-ms-dataverse-type": "IntegerType"
+        },
+        "versionnumber": {
+          "type": "string",
+          "title": "Número de versión",
+          "x-ms-dataverse-attribute": "versionnumber",
+          "x-ms-dataverse-type": "BigIntType"
+        }
+      },
+      "required": [
+        "createdbyyominame",
+        "createdonbehalfbyyominame",
+        "josh_pa_facturacionid",
+        "modifiedbyyominame",
+        "modifiedonbehalfbyyominame",
+        "ownerid",
+        "owneridname",
+        "owneridtype",
+        "owneridyominame",
+        "owningbusinessunitname",
+        "statecode"
+      ]
+    }
+  }
+}
