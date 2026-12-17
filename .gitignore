@@ -1,24 +1,30 @@
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
-
 node_modules
 dist
-dist-ssr
+dev-dist
 *.local
+.vite
+.DS_Store
+*.log
 
-# Editor directories and files
+# Variables de entorno
+.env
+.env.*
+
+# Vercel
+.vercel
+
+# Archivos locales de la CLI de Power Apps (versión en main)
+.power/
+power.config.json
+
+# Editores
 .vscode/*
 !.vscode/extensions.json
 .idea
-.DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+
+# Secretos y credenciales
+*.pem
+*.pfx
+*.key
+*.p12
+secrets*

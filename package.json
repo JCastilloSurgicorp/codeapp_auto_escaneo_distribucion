@@ -1,24 +1,21 @@
 {
-  "name": "distribucion-auto-escaneo-code",
+  "name": "distribucion-auto-escaneo",
   "private": true,
-  "version": "0.0.0",
+  "version": "2.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "typecheck": "tsc -b",
     "lint": "eslint .",
-    "preview": "vite preview",
-    "env:dev": "pac env select --environment 839302dd-fab3-ec48-bc3d-9bbd6ae09fee",
-    "push:dev": "powershell -ExecutionPolicy Bypass -File ./scripts/push-dev.ps1"
+    "preview": "vite preview"
   },
   "dependencies": {
-    "@microsoft/power-apps": "^1.2.13",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",
-    "@microsoft/power-apps-vite": "^1.0.2",
     "@types/node": "^24.10.1",
     "@types/react": "^19.2.5",
     "@types/react-dom": "^19.2.3",
@@ -29,6 +26,7 @@
     "globals": "^16.5.0",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.46.4",
-    "vite": "^7.2.4"
+    "vite": "^7.2.4",
+    "vite-plugin-pwa": "^2.0.0"
   }
 }
