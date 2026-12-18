@@ -8,7 +8,23 @@ import { sesion } from "../state/sesion";
 export type Row = Record<string, unknown>;
 export type Params = Record<string, string | number | boolean | null | undefined | readonly (string | number)[]>;
 
-export const API_URL = (import.meta.env.VITE_API_URL as string | undefined)?.replace(/\/+$/, "") || "http://127.0.0.1:8000";
+/**
+ * Backend según el dominio desde el que se abrió la app, como las apps Angular: en dev.appsurgicorperu.com el
+ * mismo dominio; en test.appsurgicorperu.com el droplet, que está en /cloud (sin /cloud responde el servidor local).
+ * Fuera de esos dominios (desarrollo local, Vercel) se usa VITE_API_URL.
+ */
+const BACKEND_POR_DOMINIO: Record<string, string> = {
+  "dev.appsurgicorperu.com": "",
+  "test.appsurgicorperu.com": "/cloud",
+};
+
+function resolverApiUrl(): string {
+  const prefijo = typeof window === "undefined" ? undefined : BACKEND_POR_DOMINIO[window.location.hostname];
+  if (prefijo !== undefined) return window.location.origin + prefijo;
+  return (import.meta.env.VITE_API_URL as string | undefined)?.replace(/\/+$/, "") || "http://127.0.0.1:8000";
+}
+
+export const API_URL = resolverApiUrl();
 
 export class ApiError extends Error {
   readonly status?: number;
