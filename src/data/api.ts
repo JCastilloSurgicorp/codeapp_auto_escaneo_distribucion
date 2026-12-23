@@ -10,11 +10,14 @@ export type Params = Record<string, string | number | boolean | null | undefined
 
 /**
  * Backend según el dominio desde el que se abrió la app, como las apps Angular: en dev.appsurgicorperu.com el
- * mismo dominio; en test.appsurgicorperu.com el droplet, que está en /cloud (sin /cloud responde el servidor local).
+ * mismo dominio; en appsurgicorperu.com y test.appsurgicorperu.com el droplet, que está en /cloud (sin /cloud
+ * responde el servidor local). Siempre el mismo origen: llamar a otro dominio lo bloquea CORS.
  * Fuera de esos dominios (desarrollo local, Vercel) se usa VITE_API_URL.
  */
 const BACKEND_POR_DOMINIO: Record<string, string> = {
   "dev.appsurgicorperu.com": "",
+  "appsurgicorperu.com": "/cloud",
+  "www.appsurgicorperu.com": "/cloud",
   "test.appsurgicorperu.com": "/cloud",
 };
 
